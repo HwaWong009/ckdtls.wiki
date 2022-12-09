@@ -6,3 +6,4 @@ Welcome to the ckdtls wiki!
 [长鑫FDC系统POC方案&报告.txt](https://github.com/HwaWong009/ckdtls/files/10102506/FDC.POC.txt)
 [长鑫FDC POC 项目计划11.18 .xlsx](https://github.com/HwaWong009/ckdtls/files/10102507/FDC.POC.11.18.xlsx)
 [cxmtfdc.txt](https://github.com/HwaWong009/ckdtls/files/10138592/cxmtfdc.txt)
+[FDC Function List_1209.txt](https://github.com/HwaWong009/ckdtls/files/10192412/FDC.Function.List_1209.txt)
